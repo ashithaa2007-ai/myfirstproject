@@ -1,0 +1,12 @@
+.kite{
+
+    flex-direction: row;
+    display: flex;
+    background-color: black;
+    width: 400%;
+    height: 500px;
+    justify-content: space-between;
+    padding: 10px;
+    
+
+}
